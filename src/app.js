@@ -9,7 +9,7 @@ const errorMiddleware = require("./middlewares/error.middleware");
 
 const app = express();
 
-// kalau pakai .env
+
 const allowedOrigin = process.env.CLIENT_URL || "http://localhost:3000";
 
 // CORS CONFIG (lebih aman & production ready)
